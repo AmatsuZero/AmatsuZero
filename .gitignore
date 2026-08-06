@@ -1,0 +1,21 @@
+# ===== AI agent / assistant files =====
+.agents/
+.codebuddy/
+.claude/
+.cursor/
+.windsurf/
+.roo/
+.aider*
+.gemini/
+.augment/
+
+# Agent instructions / memory
+AGENTS.md
+AGENT.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.github/copilot-instructions.md
+
+# Skill / tooling lockfiles
+skills-lock.json
