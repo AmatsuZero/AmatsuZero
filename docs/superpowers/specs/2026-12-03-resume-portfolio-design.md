@@ -14,7 +14,7 @@
 1. **首页**。放姓名、岗位和主要入口，以「自 2015 年从事客户端开发」说明经验，并注明目前就职于绿联智能家居部门。首屏同时点出 iOS、KMP、React Native 和 Electron。「参与过的产品」按公司展示腾讯体育、腾讯视频、微视，以及手机百度、全民小视频、好看视频和墨刀。每个产品入口跳转至对应的项目或经历。现有头像以小尺寸显示在联系区。
 2. **代表项目**。按公司分组，每组写具体工作及能核对的结果。
    - 绿联展示 iOS 构建与 KMP 发布提效，以及首次安装启动测量。
-   - 腾讯体育的 3D 观赛和 PC 开播助手各自成篇，分别使用 Cocos 3D 网球离线回放和 PC 端选择陪看比赛界面。3D 可展示项目帧率、包体增量，以及使用历史逐分数据生成约 10 分钟离线演示脚本的工作。PC 案例展示本地预览延迟和 CPU 占用，以及从立项到开发完成约两个月、于 2022 年底上线的交付背景。直播与短视频经历覆盖腾讯视频直播中台、个人直播、微视、赛事互动和百度富媒体，WebView 首屏指标明确对应腾讯体育的指定页面。全民小视频的已确认范围为消息和分享两项能力组件化。
+   - 腾讯体育的 3D 观赛和 PC 开播助手各自成篇。3D 案例用项目帧率、包体增量、GPU 耗时以及球员和球拍资产的减面数据做主视觉。PC 案例使用 PC 端选择陪看比赛界面，展示本地预览延迟和 CPU 占用，以及从立项到开发完成约两个月、于 2022 年底上线的交付背景。直播与短视频经历覆盖腾讯视频直播中台、个人直播、微视、赛事互动和百度富媒体，WebView 首屏指标明确对应腾讯体育的指定页面。全民小视频的已确认范围为消息和分享两项能力组件化。
    - 百度展示富媒体工作。全民小视频写消息和分享模块及组件化；百度直播中台写 H5 与原生能力、拍摄中台对接和直播间性能治理，可用百度沸点和春节红包作为业务背景。这些细节来自作者的早期公开简历。手机百度、好看视频由作者确认参与，产品出现于首页和百度经历；独立模块归属沿用已确认的表述。
    - 墨刀展示 React Native 移动客户端与 Swift 重构、Electron 桌面端与自动测试打包、原生取色器替换 Qt，以及用 AppKit、JavaScriptCore 和 Objective-C Runtime 重构 Sketch 插件。以早期简历为事实来源。
 3. **工作经历**。绿联智能家居部门，资深 iOS 开发工程师，2026.09.05 至今。腾讯于 2026.07.31 结束。时间线统一以年月显示，保留既有腾讯之前的职位与时间。
@@ -37,7 +37,7 @@
 ## 素材来源
 
 - App Store 图标对应 [手机百度](https://apps.apple.com/cn/app/id382201985)、[好看视频](https://apps.apple.com/cn/app/id1092031003)、[腾讯体育](https://apps.apple.com/cn/app/id570608623)、[腾讯视频](https://apps.apple.com/cn/app/id458318329)、[腾讯微视](https://apps.apple.com/cn/app/id691828408)和[墨刀](https://apps.apple.com/cn/app/id1050565468)。[全民小视频历史标识](https://bkso.baidu.com/item/%E5%BA%A6%E5%B0%8F%E8%A7%86/58791941?fromModule=lemma_inlink)见图名「全民小视频LOGO」。
-- [早期公开简历](https://amatsuzero.github.io/CVProject/)支持百度与墨刀经历。[3D 球场离线 Demo](https://amatsuzero.github.io/LastStand/posts/cocostennis/part-three/)和[PC 开播助手复盘](https://amatsuzero.github.io/LastStand/posts/pchelper/)各提供对应项目的素材与背景。[共享构建缓存复盘](https://amatsuzero.github.io/LastStand/posts/ugreen-notes/gitlab-runner-nas-cache-migration-retrospective/)支持跨 Runner 缓存验证与 KMP 校验作业的数据口径。
+- [早期公开简历](https://amatsuzero.github.io/CVProject/)支持百度与墨刀经历。[3D 球场客户端工程化](https://amatsuzero.github.io/LastStand/posts/cocostennis/part-six/)提供资产减面对照，[PC 开播助手复盘](https://amatsuzero.github.io/LastStand/posts/pchelper/)提供 PC 陪看的素材与背景。[共享构建缓存复盘](https://amatsuzero.github.io/LastStand/posts/ugreen-notes/gitlab-runner-nas-cache-migration-retrospective/)支持跨 Runner 缓存验证与 KMP 校验作业的数据口径。
 
 ## 验收
 
