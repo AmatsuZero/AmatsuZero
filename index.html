@@ -1,237 +1,293 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>姜振华 (Sam) · 资深 iOS / 客户端开发工程师</title>
-  <meta name="description" content="姜振华 (Sam) — 资深 iOS / 客户端开发工程师，近 13 年经验。专注直播、赛事内容、音视频与跨平台客户端研发。" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-</head>
-<body class="lang-zh">
-  <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button>
-  <a class="skip-link" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span><span class="ja">本文へ移動</span></a>
-
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="avatar-ring">
-        <img class="avatar-img" src="assets/img/avatar.png" alt="姜振华 (Sam) 头像" />
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>姜振华 Sam · 作品集</title>
+    <meta name="description" content="姜振华（Sam）的 iOS 与客户端开发作品集。">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/resume.js" defer></script>
+  </head>
+  <body class="lang-zh">
+    <a class="skip-link" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span><span class="ja">本文へ移動</span></a>
+    <header>
+      <div class="frame header-inner">
+        <a class="mark" href="#main"><img src="assets/img/favicon.png" width="20" height="20" alt="">姜振华 · Sam</a>
+        <nav aria-labelledby="nav-label"><span id="nav-label" class="visually-hidden"><span class="zh">章节导航</span><span class="en">Section navigation</span><span class="ja">セクションナビゲーション</span></span><a href="#ugreen"><span class="zh">构建提效</span><span class="en">Builds</span><span class="ja">ビルド</span></a><a href="#sports"><span class="zh">3D 观赛</span><span class="en">3D viewing</span><span class="ja">3D観戦</span></a><a href="#pc"><span class="zh">PC 陪看</span><span class="en">PC watch parties</span><span class="ja">PC視聴</span></a><a href="#media"><span class="zh">直播与短视频</span><span class="en">Live &amp; video</span><span class="ja">ライブ・動画</span></a><a href="#modao"><span class="zh">墨刀</span><span class="en">Modao</span><span class="ja">Modao</span></a><a href="#experience"><span class="zh">履历</span><span class="en">Career</span><span class="ja">経歴</span></a><a href="#contact"><span class="zh">联系</span><span class="en">Contact</span><span class="ja">連絡先</span></a></nav>
+        <label class="language-picker"><span class="visually-hidden"><span class="zh">选择语言</span><span class="en">Select language</span><span class="ja">言語を選択</span></span><select id="language" disabled><option value="zh">中文</option><option value="en">English</option><option value="ja">日本語</option></select></label>
       </div>
-      <div class="hero-text">
-        <h1><span class="zh">姜振华</span><span class="en">Jiang Zhenhua</span><span class="ja">姜振華</span> <span class="en-name">(Sam)</span></h1>
-        <p class="role"><span class="zh">资深 iOS / 客户端开发工程师</span><span class="en">Senior iOS / Client-side Engineer</span><span class="ja">シニア iOS / クライアントエンジニア</span></p>
-        <p class="meta"><span class="zh">10+ 年 iOS 开发经验 · 北京</span><span class="en">10+ yrs iOS dev · Beijing</span><span class="ja">10年以上のiOS開発経験 · 北京</span></p>
-        <ul class="contacts">
-          <li><a href="tel:13905355320">📱 13905355320</a></li>
-          <li><a href="mailto:jzh16s@hotmail.com">✉️ jzh16s@hotmail.com</a></li>
-          <li><a href="https://github.com/AmatsuZero" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.zhihu.com/people/jiang-zhen-hua-86" target="_blank" rel="noopener"><span class="zh">知乎</span><span class="en">Zhihu</span><span class="ja">知乎</span></a></li>
-          <li><a href="https://amatsuzero.github.io/LastStand/" target="_blank" rel="noopener"><span class="zh">技术博客</span><span class="en">Blog</span><span class="ja">技術ブログ</span></a></li>
-        </ul>
+      <div class="progress" aria-hidden="true"></div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" id="summary" aria-labelledby="cover-title">
+        <div class="frame">
+          <div class="cover">
+            <div>
+              <p class="kicker"><span class="zh">北京 · 绿联智能家居</span><span class="en">Beijing · UGREEN Smart Home</span><span class="ja">北京・UGREENスマートホーム</span></p>
+              <h1 class="name" id="cover-title"><span class="zh">姜振华</span><span class="en">Jiang Zhenhua</span><span class="ja">姜 振華</span></h1>
+              <p class="latin-name">Sam Jiang</p>
+              <p class="role"><span class="zh">资深 iOS 开发工程师</span><span class="en">Senior iOS Engineer</span><span class="ja">シニア iOS エンジニア</span></p>
+              <p class="dek"><span class="zh">自 2015 年从事客户端研发。参与过设计工具、短视频和体育直播，近期专注 iOS 构建、KMP 交付和真机性能测量。</span><span class="en">Building client software since 2015, across design tools, short video and sports live streaming. Recently focused on iOS builds, KMP delivery and on-device performance measurement.</span><span class="ja">2015年からクライアント開発に従事。デザインツール、ショート動画、スポーツライブ配信を経験し、現在はiOSビルド、KMPデリバリー、実機性能測定に注力。</span></p>
+              <div class="hero-links"><a class="primary" href="#projects"><span class="zh">看代表项目 ↓</span><span class="en">View selected work ↓</span><span class="ja">代表プロジェクトを見る ↓</span></a><a href="https://amatsuzero.github.io/LastStand/" target="_blank" rel="noopener"><span class="zh">技术博客 ↗</span><span class="en">Technical blog ↗</span><span class="ja">技術ブログ ↗</span></a></div>
+            </div>
+            <figure class="hero-work">
+              <div class="court-proof">
+                <div class="court-lines" aria-hidden="true"><i></i><i></i></div>
+                <p class="court-project"><span class="zh">腾讯体育 · 3D 观赛</span><span class="en">Tencent Sports · 3D viewing</span><span class="ja">Tencent Sports・3D観戦</span></p>
+                <p class="court-score">60 <span>FPS</span></p>
+                <p class="court-fact"><span class="zh">项目稳定帧率</span><span class="en">stable project frame rate</span><span class="ja">安定したフレームレート</span></p>
+                <p class="court-foot">&lt; 500 KB <span class="zh">App 包体增量</span><span class="en">app size increase</span><span class="ja">アプリサイズ増分</span></p>
+              </div>
+              <figcaption class="media-label"><a href="#sports"><span class="zh">查看项目结果与资产优化 ↗</span><span class="en">See results and asset optimization ↗</span><span class="ja">成果とアセット最適化を見る ↗</span></a></figcaption>
+            </figure>
+          </div>
+          <aside class="product-band" aria-labelledby="apps">
+            <h2 id="apps"><span class="zh">参与过的产品</span><span class="en">Products I contributed to</span><span class="ja">参加したプロダクト</span></h2>
+            <ul>
+              <li><a href="#sports"><img src="assets/img/products/app-tencent-sports.png" alt="" width="35" height="35"><span class="zh">腾讯体育</span><span class="en">Tencent Sports</span><span class="ja">Tencent Sports</span></a></li>
+              <li><a href="#media"><img src="assets/img/products/app-tencent-video.png" alt="" width="35" height="35"><span class="zh">腾讯视频</span><span class="en">Tencent Video</span><span class="ja">Tencent Video</span></a></li>
+              <li><a href="#media"><img src="assets/img/products/app-weishi.png" alt="" width="35" height="35"><span class="zh">微视</span><span class="en">Weishi</span><span class="ja">Weishi</span></a></li>
+              <li><a href="#media"><img src="assets/img/products/app-baidu.png" alt="" width="35" height="35"><span class="zh">手机百度</span><span class="en">Baidu App</span><span class="ja">Baiduアプリ</span></a></li>
+              <li><a href="#media"><span class="historic-mark"><img src="assets/img/products/app-quanmin.png" alt="" width="144" height="96"></span><span class="zh">全民小视频</span><span class="en">Quanmin Short Video</span><span class="ja">Quanminショート動画</span></a></li>
+              <li><a href="#media"><img src="assets/img/products/app-haokan.png" alt="" width="35" height="35"><span class="zh">好看视频</span><span class="en">Haokan Video</span><span class="ja">Haokan Video</span></a></li>
+              <li><a href="#modao"><img src="assets/img/products/app-modao.png" alt="" width="35" height="35"><span class="zh">墨刀</span><span class="en">Modao</span><span class="ja">Modao</span></a></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+      <div id="projects">
+        <section class="chapter dark" id="ugreen" aria-labelledby="ugreen-title">
+          <div class="frame two">
+            <div>
+              <p class="kicker"><span class="zh">绿联智能家居 · 2026.09 至今</span><span class="en">UGREEN Smart Home · since Sep 2026</span><span class="ja">UGREENスマートホーム・2026年9月から</span></p>
+              <h2 class="title" id="ugreen-title"><span class="zh">KMP 构建<br>跳过重复链接</span><span class="en">KMP builds<br>skip repeated linking</span><span class="ja">KMPビルド<br>重複リンクを省略</span></h2>
+              <p class="time">10:42 → 1:03</p>
+              <p class="small"><span class="zh">同一台 Mac、同一提交的完整校验作业，包含缓存恢复和打包。</span><span class="en">Full verification on the same Mac and commit, including cache restore and packaging.</span><span class="ja">同一Mac・同一コミットでの完全検証。キャッシュ復元とパッケージングを含む。</span></p>
+              <p class="dek"><span class="zh">校验缓存中的真机与模拟器 framework，复用两份产物打包成 XCFramework。</span><span class="en">Validated cached device and simulator frameworks, then packaged the two outputs as an XCFramework.</span><span class="ja">キャッシュ済みの実機・シミュレータframeworkを検証し、2つの成果物をXCFrameworkとしてパッケージ化。</span></p>
+              <a class="text-link" href="https://amatsuzero.github.io/LastStand/posts/ugreen-notes/gitlab-runner-nas-cache-migration-retrospective/" target="_blank" rel="noopener"><span class="zh">测量方法与迁移复盘 ↗</span><span class="en">Measurement and migration review ↗</span><span class="ja">測定方法と移行レビュー ↗</span></a></div>
+            <div>
+              <figure class="measure" id="timing">
+                <h3><span class="zh">完整校验作业耗时</span><span class="en">Full verification duration</span><span class="ja">完全検証の所要時間</span></h3>
+                <dl>
+                  <div class="row">
+                    <dt><span class="zh">冷跑</span><span class="en">Cold run</span><span class="ja">コールド実行</span></dt>
+                    <dd><span class="track" aria-hidden="true"><i style="--amount:100%"></i></span><b>10:42</b></dd>
+                  </div>
+                  <div class="row">
+                    <dt><span class="zh">复用后</span><span class="en">With reuse</span><span class="ja">再利用後</span></dt>
+                    <dd><span class="track" aria-hidden="true"><i style="--amount:9.81%"></i></span><b>1:03</b></dd>
+                  </div>
+                </dl>
+                <button id="replay" type="button" aria-controls="timing"><span class="zh">重播对比动画</span><span class="en">Replay comparison</span><span class="ja">比較を再生</span></button></figure>
+              <div class="support">
+                <p><strong>24 <span class="zh">个 Git Pod</span><span class="en">Git Pods</span><span class="ja">個のGit Pod</span></strong><br><span class="zh">跨 Runner 复用全部命中</span><span class="en">all reused across runners</span><span class="ja">Runner間で全て再利用</span></p>
+                <p><strong>3 <span class="zh">次独立重装</span><span class="en">independent reinstalls</span><span class="ja">回の独立した再インストール</span></strong><br><span class="zh">XCTest 本地真机启动采样通过</span><span class="en">XCTest on-device startup samples passed</span><span class="ja">XCTest実機起動サンプルが合格</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="chapter" id="sports" aria-labelledby="sports-title">
+          <div class="frame two">
+            <figure class="live-capture"><a href="assets/img/tencent-sports-3d-app.png" target="_blank" rel="noopener"><img src="assets/img/tencent-sports-3d-app.png" width="1179" height="2556" loading="lazy" alt="腾讯体育 App 的 3D 动画赛况、比分和逐分记录" data-alt-zh="腾讯体育 App 的 3D 动画赛况、比分和逐分记录" data-alt-en="Tencent Sports app showing the 3D match, scoreboard and point-by-point updates" data-alt-ja="テンセントスポーツの3D観戦画面、スコア、ポイントごとの試合経過"></a>
+              <figcaption class="media-label"><span class="zh">腾讯体育 App · 3D 动画赛况，点击查看原图</span><span class="en">Tencent Sports app · 3D animated match, open full image</span><span class="ja">Tencent Sportsアプリ・3Dアニメーション試合、原寸画像を開く</span></figcaption>
+            </figure>
+            <div>
+              <p class="kicker"><span class="zh">腾讯体育</span><span class="en">Tencent Sports</span><span class="ja">テンセントスポーツ</span></p>
+              <h2 class="title" id="sports-title"><span class="zh">3D 观赛</span><span class="en">3D viewing</span><span class="ja">3D観戦</span></h2>
+              <p class="dek"><span class="zh">将 Cocos Creator 3D 接入 iOS，负责场景切换、资源分包、跨端桥接与稳定性。通过减面与纹理压缩降低渲染负担。</span><span class="en">Integrated Cocos Creator 3D with iOS; owned scene switching, asset subpackages, cross-platform bridges and stability. Reduced rendering load with mesh reduction and texture compression.</span><span class="ja">Cocos Creator 3DをiOSに統合し、シーン切り替え、アセット分割、クロスプラットフォームブリッジ、安定性を担当。メッシュ削減とテクスチャ圧縮で描画負荷を低減。</span></p>
+              <dl class="proof">
+                <div>
+                  <dt>60 FPS</dt>
+                  <dd><span class="zh">项目稳定帧率</span><span class="en">stable frame rate</span><span class="ja">安定したフレームレート</span></dd>
+                </div>
+                <div>
+                  <dt>&lt; 500 KB</dt>
+                  <dd><span class="zh">App 包体增量</span><span class="en">app size increase</span><span class="ja">アプリサイズ増分</span></dd>
+                </div>
+                <div>
+                  <dt>&lt; 2 ms</dt>
+                  <dd><span class="zh">GPU 耗时</span><span class="en">GPU time</span><span class="ja">GPU時間</span></dd>
+                </div>
+              </dl>
+              <details class="mesh-summary">
+                <summary><span class="zh">首帧与模型减面数据</span><span class="en">First frame and mesh reduction</span><span class="ja">初回フレームとメッシュ削減</span></summary>
+                <p><span class="zh">首帧加载约 960–1,100 ms。球员模型 15,000 → 5,560 个三角面；球拍模型 49,999 → 9,529 个三角面。</span><span class="en">First frame: about 960–1,100 ms. Player mesh: 15,000 → 5,560 triangles; racket mesh: 49,999 → 9,529.</span><span class="ja">初回フレームは約960〜1,100ms。選手モデルは15,000→5,560三角形、ラケットモデルは49,999→9,529三角形。</span></p>
+              </details>
+              <a class="text-link" href="https://amatsuzero.github.io/LastStand/posts/cocostennis/part-six/" target="_blank" rel="noopener"><span class="zh">查看客户端工程化与优化 ↗</span><span class="en">Read the engineering and optimization review ↗</span><span class="ja">エンジニアリングと最適化の記録を見る ↗</span></a></div>
+          </div>
+        </section>
+        <section class="chapter pc" id="pc" aria-labelledby="pc-title">
+          <div class="frame two">
+            <div>
+              <p class="kicker"><span class="zh">腾讯体育</span><span class="en">Tencent Sports</span><span class="ja">テンセントスポーツ</span> · 2022</p>
+              <h2 class="title" id="pc-title"><span class="zh">PC 开播助手<br>与比赛陪看</span><span class="en">PC streaming assistant<br>and watch party</span><span class="ja">PC配信アシスタント<br>とウォッチパーティー</span></h2>
+              <p class="dek"><span class="zh">在腾讯视频开播助手上接入赛事陪看和主播连麦。使用 Electron、OBS Node 与 TRTC，并通过原生子窗口降低本地预览开销。</span><span class="en">Added match watch-party and host co-streaming to Tencent Video's streaming assistant. Used Electron, OBS Node and TRTC, with native child windows to reduce local preview overhead.</span><span class="ja">Tencent Video配信アシスタントに試合ウォッチパーティーと配信者コラボを追加。Electron、OBS Node、TRTCを使い、ネイティブ子ウィンドウでローカルプレビュー負荷を低減。</span></p>
+              <dl class="proof">
+                <div>
+                  <dt>&lt; 5 ms</dt>
+                  <dd><span class="zh">本地视频预览延迟</span><span class="en">local preview latency</span><span class="ja">ローカルプレビュー遅延</span></dd>
+                </div>
+                <div>
+                  <dt>&lt; 10%</dt>
+                  <dd><span class="zh">本地预览 CPU 占用</span><span class="en">local preview CPU use</span><span class="ja">ローカルプレビューCPU使用率</span></dd>
+                </div>
+                <div>
+                  <dt><span class="zh">约 2 个月</span><span class="en">about 2 months</span><span class="ja">約2か月</span></dt>
+                  <dd><span class="zh">从立项到开发完成，2022 年底上线</span><span class="en">from kickoff to completion; launched late 2022</span><span class="ja">立ち上げから開発完了まで。2022年末にリリース</span></dd>
+                </div>
+              </dl>
+              <a class="text-link" href="https://amatsuzero.github.io/LastStand/posts/pchelper/" target="_blank" rel="noopener"><span class="zh">PC 端开发复盘 ↗</span><span class="en">PC development review ↗</span><span class="ja">PC開発レビュー ↗</span></a></div>
+            <figure class="pc-media"><img src="assets/img/pc-watch-party.webp" loading="lazy" alt="PC 开播助手中选择陪看比赛的界面" data-alt-zh="PC 开播助手中选择陪看比赛的界面" data-alt-en="Match selection screen in the PC streaming assistant" data-alt-ja="PC配信アシスタントの試合選択画面">
+              <figcaption class="media-label"><span class="zh">PC 开播助手 · 选择陪看比赛</span><span class="en">PC streaming assistant · select a match</span><span class="ja">PC配信アシスタント・試合を選択</span></figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="chapter" id="media" aria-labelledby="media-title">
+          <div class="frame">
+            <p class="kicker"><span class="zh">腾讯与百度</span><span class="en">Tencent and Baidu</span><span class="ja">TencentとBaidu</span></p>
+            <h2 class="title" id="media-title"><span class="zh">直播与短视频</span><span class="en">Live streaming &amp; short video</span><span class="ja">ライブ配信とショート動画</span></h2>
+            <div class="split-story">
+              <section>
+                <h3><span class="zh">腾讯视频与微视</span><span class="en">Tencent Video and Weishi</span><span class="ja">Tencent VideoとWeishi</span></h3>
+                <p><span class="zh">参与腾讯视频直播中台、微视和个人直播相关功能，以及性能与稳定性治理。</span><span class="en">Contributed to Tencent Video live middleware, Weishi and personal live features, plus performance and stability work.</span><span class="ja">Tencent Videoの配信ミドルウェア、Weishi、個人配信機能、パフォーマンス・安定性改善に参加。</span></p>
+              </section>
+              <section>
+                <h3><span class="zh">腾讯体育互动</span><span class="en">Tencent Sports interaction</span><span class="ja">Tencent Sportsインタラクション</span></h3>
+                <p><span class="zh">参与赛事弹幕与 WebView 预渲染；金币页、帖子底层页等指定场景首屏耗时下降约 87%。</span><span class="en">Contributed to match danmaku and WebView pre-rendering; first-screen time fell about 87% for specified coin and post-page scenarios.</span><span class="ja">試合弾幕とWebViewプリレンダリングに参加。コイン・投稿ページなど指定シーンで初回表示時間を約87%短縮。</span></p>
+              </section>
+              <section>
+                <h3><span class="zh">百度直播与拍摄器</span><span class="en">Baidu live and camera</span><span class="ja">Baiduライブとカメラ</span></h3>
+                <p><span class="zh">建设直播中台 H5 与原生能力、对接拍摄器，支持百度沸点和春节红包等活动；参与手机百度、好看视频相关工作。</span><span class="en">Built H5 and native capabilities for live middleware and integrated the camera, supporting Baidu Hotspot and Spring Festival red-envelope campaigns; contributed to Baidu App and Haokan Video.</span><span class="ja">配信ミドルウェアのH5・ネイティブ機能とカメラを統合し、Baidu Hotspotや春節お年玉キャンペーンを支援。BaiduアプリとHaokan Videoにも参加。</span></p>
+              </section>
+              <section>
+                <h3><span class="zh">全民小视频</span><span class="en">Quanmin Short Video</span><span class="ja">Quanminショート動画</span></h3>
+                <p><span class="zh">负责消息和分享两项功能，并组件化供其他团队复用。</span><span class="en">Owned messaging and sharing features, componentized for reuse by other teams.</span><span class="ja">メッセージと共有機能を担当し、他チームが再利用できるコンポーネントにした。</span></p>
+              </section>
+            </div>
+          </div>
+        </section>
+        <section class="chapter" id="modao" aria-labelledby="modao-title">
+          <div class="frame two">
+            <div>
+              <p class="kicker">Modao · 2017.04–2018.05</p>
+              <h2 class="title" id="modao-title"><span class="zh">移动端、桌面端与设计插件</span><span class="en">Mobile, desktop &amp; design plugins</span><span class="ja">モバイル、デスクトップ、デザインプラグイン</span></h2>
+              <p class="dek"><span class="zh">参与设计工具客户端开发，从原生体验到发布自动化，再到 Sketch 设计稿解析。</span><span class="en">Built design-tool clients: native experience, release automation and Sketch document parsing.</span><span class="ja">デザインツールのクライアント開発に参加。ネイティブ体験、リリース自動化、Sketchドキュメント解析まで担当。</span></p>
+            </div>
+            <dl class="tools">
+              <div>
+                <dt>React Native</dt>
+                <dd><span class="zh">移动端研发与异常监控，用 Swift 重构 iOS 客户端。</span><span class="en">Mobile development and crash monitoring; rewrote the iOS client in Swift.</span><span class="ja">モバイル開発と障害監視。iOSクライアントをSwiftで再構築。</span></dd>
+              </div>
+              <div>
+                <dt>Electron</dt>
+                <dd><span class="zh">桌面端研发、自动测试、打包与上传，替换原有 Qt 取色器。</span><span class="en">Desktop development, automated testing, packaging and upload; replaced the Qt color picker.</span><span class="ja">デスクトップ開発、自動テスト、パッケージング、アップロード。Qtカラーピッカーを置換。</span></dd>
+              </div>
+              <div>
+                <dt>Sketch</dt>
+                <dd><span class="zh">以 AppKit 重写界面，用 JavaScriptCore 与 Objective-C Runtime 重构解析。</span><span class="en">Rewrote UI with AppKit and parsing with JavaScriptCore and Objective-C Runtime.</span><span class="ja">AppKitでUIを再構築し、JavaScriptCoreとObjective-C Runtimeで解析を再設計。</span></dd>
+              </div>
+            </dl>
+          </div>
+        </section>
       </div>
-    </div>
-  </header>
-
-  <main id="main" class="layout">
-    <div class="content">
-
-      <section id="summary" class="card">
-        <h2><span class="zh">个人优势</span><span class="en">Summary</span><span class="ja">概要</span></h2>
-        <p><span class="zh">自 2015 年从事客户端开发，长期负责直播、赛事内容、互动与音视频场景，能推进复杂业务从方案验证到线上交付。iOS 基础扎实，兼具 KMM / Compose、Cocos、Electron / Node.js、React Native、鸿蒙 ArkTS 等跨平台经验。</span><span class="en">Client-side engineering since 2015, long focused on live streaming, sports content, interaction and audio/video — able to drive complex features from prototyping to production. Solid iOS fundamentals plus cross-platform experience with KMM/Compose, Cocos, Electron/Node.js, React Native and HarmonyOS ArkTS.</span><span class="ja">2015年からクライアントサイド開発に従事し、ライブ配信・試合コンテンツ・インタラクション・音声/映像領域を長年担当。複雑な機能を検証から本番リリースまで牽引できる。iOSの基礎が堅牢で、KMM/Compose、Cocos、Electron/Node.js、React Native、HarmonyOS（ArkTS）などのクロスプラットフォーム経験も兼备。</span></p>
-        <p><span class="zh">擅长性能优化与稳定性治理，关注首屏、帧率、CPU / GPU、包体、崩溃等指标；熟练使用 AI 工具辅助技术调研、方案拆解、代码生成、代码评审与日志 / Crash 分析。</span><span class="en">Strong at performance optimization and stability governance — first-screen, frame rate, CPU/GPU, app size, crash metrics. Fluent with AI tooling for research, design breakdown, code generation, review, and log/crash analysis.</span><span class="ja">パフォーマンス最適化と安定性向上（初回描画・フレームレート・CPU/GPU・アプリサイズ・クラッシュ等の指標）を得意とする。技術調査・設計分解・コード生成・レビュー・ログ/Crash解析をAIツールで効率化。</span></p>
-      </section>
-
-      <section id="skills" class="card">
-        <h2><span class="zh">核心技能</span><span class="en">Core Skills</span><span class="ja">主なスキル</span></h2>
-
-        <div class="skill-group">
-          <h3>iOS</h3>
-          <ul class="tags">
-            <li>Swift</li><li>Objective-C</li><li>SwiftUI</li><li>UIKit</li>
-            <li><span class="zh">多线程</span><span class="en">Multithreading</span><span class="ja">マルチスレッド</span></li>
-            <li><span class="zh">性能优化</span><span class="en">Perf. Optimization</span><span class="ja">パフォーマンス最適化</span></li>
-            <li><span class="zh">稳定性治理</span><span class="en">Stability</span><span class="ja">安定性向上</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h3><span class="zh">跨平台 / 桌面端</span><span class="en">Cross-platform / Desktop</span><span class="ja">クロスプラットフォーム / デスクトップ</span></h3>
-          <ul class="tags">
-            <li>KMM</li><li>Compose</li><li>Cocos Creator</li><li>Electron</li>
-            <li>Node.js</li><li>React Native</li>
-            <li>ArkTS <span class="zh">(鸿蒙)</span><span class="en">(HarmonyOS)</span><span class="ja">（HarmonyOS）</span></li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h3><span class="zh">音视频 / 图形 / 互动</span><span class="en">AV / Graphics / Interaction</span><span class="ja">音声/映像 / グラフィックス / インタラクション</span></h3>
-          <ul class="tags">
-            <li>TRTC</li><li>OBS Node</li><li>SDL</li><li>Metal</li>
-            <li>SceneKit</li><li>FFMPEG</li>
-            <li>JSBridge / JSB</li>
-          </ul>
-        </div>
-
-        <div class="skill-group">
-          <h3><span class="zh">工程化</span><span class="en">Engineering</span><span class="ja">エンジニアリング</span></h3>
-          <ul class="tags">
-            <li>CI/CD</li>
-            <li><span class="zh">工具链建设</span><span class="en">Toolchain</span><span class="ja">ツールチェーン構築</span></li>
-            <li><span class="zh">跨语言通信</span><span class="en">Cross-language IPC</span><span class="ja">クロス言語通信</span></li>
-            <li><span class="zh">AI Coding / AIGC 辅助研发</span><span class="en">AI Coding / AIGC-assisted dev</span><span class="ja">AI Coding / AIGC活用開発</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="experience" class="card">
-        <h2><span class="zh">工作经历</span><span class="en">Experience</span><span class="ja">職歴</span></h2>
-        <ol class="timeline">
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">腾讯科技（北京）有限公司</span><span class="en">Tencent (Beijing)</span><span class="ja">テンセント（北京）</span></span>
-              <span class="t-date">2021.05 - <span class="zh">至今</span><span class="en">present</span><span class="ja">現在</span></span>
-            </div>
-            <p class="t-role"><span class="zh">腾讯体育 iOS / 客户端开发</span><span class="en">Tencent Sports — iOS / Client Engineer</span><span class="ja">テンセント・スポーツ iOS / クライアント開発</span></p>
-            <p><span class="zh">负责沉浸式体验、发布器、比赛互动、弹幕、鸿蒙与跨端版本建设；此前负责腾讯视频直播中台、微视和个人直播相关功能、性能优化与稳定性治理。</span><span class="en">Owned immersive experience, publisher, match interaction, danmaku, HarmonyOS and cross-platform builds; previously Tencent Video live-streaming middleware, Weishi and personal live features, perf and stability.</span><span class="ja">没入型体験・投稿機能・試合インタラクション・弾幕・HarmonyOS・クロスプラットフォーム版の開発を担当。以前はテンセント・ビデオの配信ミドルウェア、Weishi、個人配信機能、パフォーマンスと安定性向上を担当。</span></p>
-          </li>
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">百度时代网络技术（北京）有限公司</span><span class="en">Baidu (Beijing)</span><span class="ja">バイドゥ（北京）</span></span>
-              <span class="t-date">2018.05 - 2021.04</span>
-            </div>
-            <p class="t-role"><span class="zh">iOS 高级开发工程师 · 富媒体研发部</span><span class="en">Senior iOS Engineer · Rich Media R&D</span><span class="ja">シニアiOSエンジニア・リッチメディア開発部</span></p>
-            <p><span class="zh">负责百度直播中台、小视频拍摄器、主客态直播等业务开发，参与性能优化、稳定性治理和创新项目探索。</span><span class="en">Built Baidu live middleware, short-video camera, host/guest live features; led perf/stability and innovation spikes.</span><span class="ja">バイドゥ配信ミドルウェア、ショート動画カメラ、配信（ホスト/ゲスト）機能を開発。パフォーマンス・安定性向上および新規企画を主導。</span></p>
-          </li>
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">北京磨刀刻石科技有限公司</span><span class="en">Beijing Modao Keshí Tech</span><span class="ja">北京 Modao Keshí Tech</span></span>
-              <span class="t-date">2017.04 - 2018.05</span>
-            </div>
-            <p class="t-role"><span class="zh">客户端开发工程师 · 产品研发部</span><span class="en">Client Engineer · Product R&D</span><span class="ja">クライアントエンジニア・製品開発部</span></p>
-            <p><span class="zh">负责 React Native 移动端、Electron 桌面端和 Sketch 插件；用 Swift 重构 iOS 客户端和取色器，提升稳定性、体积与动画流畅度。</span><span class="en">React Native mobile, Electron desktop and Sketch plugins; rewrote iOS client and color picker in Swift, improving stability, size and animation smoothness.</span><span class="ja">React Nativeモバイル、Electronデスクトップ、Sketchプラグインを担当。iOSクライアントとカラーピッカーをSwiftで再実装し、安定性・サイズ・アニメーションの滑らかさを改善。</span></p>
-          </li>
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">北京四象联创科技有限公司</span><span class="en">Beijing Sixiang Lianchuang Tech</span><span class="ja">北京 Sixiang Lianchuang Tech</span></span>
-              <span class="t-date">2016.04 - 2017.03</span>
-            </div>
-            <p class="t-role"><span class="zh">iOS 开发工程师 · 产品研发部</span><span class="en">iOS Engineer · Product R&D</span><span class="ja">iOSエンジニア・製品開発部</span></p>
-            <p><span class="zh">负责 iOS 客户端功能开发与维护。</span><span class="en">iOS client feature development and maintenance.</span><span class="ja">iOSクライアントの機能開発と保守。</span></p>
-          </li>
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">阿大物流科技有限公司</span><span class="en">Ada Logistics Tech</span><span class="ja">Ada Logistics Tech</span></span>
-              <span class="t-date">2015.09 - 2016.04</span>
-            </div>
-            <p class="t-role"><span class="zh">iOS 开发工程师 · 产品研发部</span><span class="en">iOS Engineer · Product R&D</span><span class="ja">iOSエンジニア・製品開発部</span></p>
-            <p><span class="zh">负责 iOS 客户端开发。</span><span class="en">iOS client development.</span><span class="ja">iOSクライアント開発。</span></p>
-          </li>
-          <li>
-            <div class="t-head">
-              <span class="t-org"><span class="zh">歌尔声学股份有限公司</span><span class="en">Goertek</span><span class="ja">Goertek</span></span>
-              <span class="t-date">2013.07 - 2015.03</span>
-            </div>
-            <p class="t-role"><span class="zh">客户质量工程师 · CEP 部门</span><span class="en">Customer Quality Engineer · CEP</span><span class="ja">顧客品質エンジニア・CEP部</span></p>
-            <p><span class="zh">负责客户质量管理相关工作。</span><span class="en">Customer quality management.</span><span class="ja">顧客品質管理を担当。</span></p>
-          </li>
-        </ol>
-      </section>
-
-      <section id="projects" class="card">
-        <h2><span class="zh">重点项目经历</span><span class="en">Key Projects</span><span class="ja">主なプロジェクト</span></h2>
-
-        <article class="project">
-          <div class="p-head">
-            <h3><span class="zh">3D 球场 / 3D 赛事直播方案</span><span class="en">3D Stadium / 3D Live Match</span><span class="ja">3Dスタジアム / 3Dライブ試合</span></h3>
-            <span class="p-tag"><span class="zh">腾讯体育 · 2024 - 2025</span><span class="en">Tencent Sports · 2024–2025</span><span class="ja">テンセント・スポーツ・2024–2025</span></span>
+      <section class="chapter resume" id="experience" aria-labelledby="career-title">
+        <div class="frame two">
+          <div>
+            <h2 class="title" id="career-title"><span class="zh">工作履历</span><span class="en">Career</span><span class="ja">職歴</span></h2>
+            <dl class="jobs">
+              <dt><span class="zh">绿联智能家居 · 资深 iOS 开发工程师</span><span class="en">UGREEN Smart Home · Senior iOS Engineer</span><span class="ja">UGREENスマートホーム・シニアiOSエンジニア</span></dt>
+              <dd><time datetime="2026-09-05">2026.09</time> — <span class="zh">至今</span><span class="en">present</span><span class="ja">現在</span></dd>
+              <dt><span class="zh">腾讯科技（北京）有限公司 · iOS / 客户端开发</span><span class="en">Tencent (Beijing) · iOS / Client Engineering</span><span class="ja">Tencent（北京）・iOS / クライアント開発</span></dt>
+              <dd>2021.05 — <time datetime="2026-07-31">2026.07</time></dd>
+              <dt><span class="zh">百度时代网络技术（北京）有限公司 · 高级 iOS 开发工程师</span><span class="en">Baidu (Beijing) · Senior iOS Engineer</span><span class="ja">Baidu（北京）・シニアiOSエンジニア</span></dt>
+              <dd>2018.05 — 2021.04</dd>
+              <dt><span class="zh">北京磨刀刻石科技有限公司 · 客户端开发工程师</span><span class="en">Beijing Modao Keshi Tech · Client Engineer</span><span class="ja">北京Modao Keshi Tech・クライアントエンジニア</span></dt>
+              <dd>2017.04 — 2018.05</dd>
+              <dt><span class="zh">北京四象联创科技有限公司 · iOS 开发工程师</span><span class="en">Beijing Sixiang Lianchuang Tech · iOS Engineer</span><span class="ja">北京Sixiang Lianchuang Tech・iOSエンジニア</span></dt>
+              <dd>2016.04 — 2017.03</dd>
+              <dt><span class="zh">阿大物流科技有限公司 · iOS 开发工程师</span><span class="en">Ada Logistics Tech · iOS Engineer</span><span class="ja">Ada Logistics Tech・iOSエンジニア</span></dt>
+              <dd>2015.09 — 2016.04</dd>
+              <dt><span class="zh">歌尔声学股份有限公司 · 客户质量工程师</span><span class="en">Goertek · Customer Quality Engineer</span><span class="ja">Goertek・顧客品質エンジニア</span></dt>
+              <dd>2013.07 — 2015.03</dd>
+            </dl>
           </div>
-          <p><span class="zh">面向无视频版权赛事，打造 3D 场景化观赛体验，提升文字赛况消费体验与产品差异化。负责 Cocos Creator 3D 接入 iOS，完成 Three.js / Cocos 选型、场景切换、资源分包、JSBridge / JSB 通信与异常上报。</span><span class="en">For copyright-free matches, built a 3D scenario viewing experience to lift text-based match consumption and product differentiation. Owned Cocos Creator 3D integration on iOS — Three.js/Cocos selection, scene switching, asset subpackaging, JSBridge/JSB comms and anomaly reporting.</span><span class="ja">放映権のない試合向けに、3Dシチュエーション視聴体験を構築し、テキスト中心の試合消費体験と差別化を向上。Cocos Creator 3DのiOS組み込みを担当（Three.js/Cocosの選定、シーン切り替え、アセット分割、JSBridge/JSB通信、異常レポート）。</span></p>
-          <p><span class="zh">设计路由化场景切换替代双引擎实例改造，降低引擎侵入；借助 AI 工具辅助 Cocos / JSB 接入调研、日志归因与脚本生成，加速黑屏和内存峰值问题定位。定位并修复 OpenAL 音频资源竞争导致的频繁进出崩溃，补齐日志落盘和异常协同链路。</span><span class="en">Designed route-based scene switching instead of dual-engine instances to reduce engine intrusion; used AI for Cocos/JSB research, log attribution and script generation, speeding up black-screen and memory-peak diagnosis. Fixed frequent enter/exit crashes from OpenAL audio resource contention; added log persistence and anomaly collaboration.</span><span class="ja">デュアルエンジン方式ではなくルーティングによるシーン切り替えを設計し、エンジンへの侵入を低減。AIツールでCocos/JSBの調査・ログ原因分析・スクリプト生成を支援し、ブラックスクリーンやメモリピークの特定を高速化。OpenALの音声リソース競合による頻繁な出入りクラッシュを特定・修正し、ログ保存と異常連携の仕組みを整備。</span></p>
-          <p class="result"><strong><span class="zh">成果：</span><span class="en">Results:</span><span class="ja">成果：</span></strong> <span class="zh">包体增量 &lt; 500KB，资源包约 19.62MB；首帧约 960 - 1100ms，稳定 60FPS，CPU 均值约 30%，GPU 耗时 &lt; 2ms。</span><span class="en">package increment &lt; 500KB, asset pack ~19.62MB; first frame ~960–1100ms, stable 60FPS, avg CPU ~30%, GPU cost &lt; 2ms.</span><span class="ja">パッケージ増分&lt;500KB、アセット約19.62MB。初回フレーム約960–1100ms、安定60FPS、平均CPU約30%、GPU負荷&lt;2ms。</span></p>
-        </article>
-
-        <article class="project">
-          <div class="p-head">
-            <h3><span class="zh">PC 开播助手 / 比赛陪看能力</span><span class="en">PC Streaming Assistant / Watch-Party</span><span class="ja">PC配信アシスタント / ウォッチパーティー</span></h3>
-            <span class="p-tag"><span class="zh">腾讯体育 · 2022</span><span class="en">Tencent Sports · 2022</span><span class="ja">テンセント・スポーツ・2022</span></span>
+          <div id="output">
+            <h3><span class="zh">技术写作</span><span class="en">Technical writing</span><span class="ja">技術執筆</span></h3>
+            <ul class="writing">
+              <li><a href="https://amatsuzero.github.io/LastStand/posts/ugreen-notes/gitlab-runner-nas-cache-migration-retrospective/" target="_blank" rel="noopener"><span class="zh">两台 Mac 怎样共享构建缓存</span><span class="en">How two Macs share a build cache</span><span class="ja">2台のMacでビルドキャッシュを共有する方法</span></a></li>
+              <li><a href="https://amatsuzero.github.io/LastStand/posts/pchelper/" target="_blank" rel="noopener"><span class="zh">PC 开播助手开发复盘</span><span class="en">PC streaming assistant review</span><span class="ja">PC配信アシスタント開発レビュー</span></a></li>
+            </ul>
+            <section class="contact" id="contact" aria-labelledby="contact-title">
+              <div>
+                <h3 id="contact-title"><span class="zh">联系我</span><span class="en">Contact</span><span class="ja">連絡先</span></h3>
+                <p><span class="zh">微信扫码添加好友，点击可打开原图。</span><span class="en">Scan WeChat to connect; open the full image on click.</span><span class="ja">WeChatで友だち追加。クリックで原寸画像を開けます。</span></p>
+                <div class="profile"><img src="assets/img/avatar.png" alt="" width="27" height="27"><a href="tel:13905355320">13905355320</a><a href="mailto:jzh16s@hotmail.com">jzh16s@hotmail.com</a><a href="https://github.com/AmatsuZero" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.zhihu.com/people/jiang-zhen-hua-86" target="_blank" rel="noopener">Zhihu ↗</a><a href="https://amatsuzero.github.io/LastStand/" target="_blank" rel="noopener"><span class="zh">博客 ↗</span><span class="en">Blog ↗</span><span class="ja">ブログ ↗</span></a></div>
+              </div>
+              <a class="qr" href="assets/img/wechat-contact.jpg" target="_blank" rel="noopener"><img src="assets/img/wechat-contact.jpg" width="888" height="1131" alt="姜振华的微信联系二维码" data-alt-zh="姜振华的微信联系二维码" data-alt-en="Sam Jiang’s WeChat contact QR code" data-alt-ja="姜振華のWeChat連絡先QRコード" loading="lazy"></a></section>
           </div>
-          <p><span class="zh">基于 Electron + Vue.js + Node.js + OBS Node 扩展 PC 开播能力，支持赛事主播比赛陪看、连麦与推流。最小侵入改造 OBS Node，扩展 TRTC 协议、连麦、云混流与 SEI 状态同步；设计多房间 / 子房间架构，统一比赛画面、主播画面和状态流。</span><span class="en">Built PC streaming on Electron + Vue.js + Node.js + OBS Node, enabling match watch-party, co-streaming and push. Minimally patched OBS Node to add TRTC, co-streaming, cloud mixing and SEI sync; designed multi/sub-room architecture unifying match, host and state streams.</span><span class="ja">Electron + Vue.js + Node.js + OBS Node を用いてPC配信機能を拡張し、試合のウォッチパーティー・共演・配信（プッシュ）を実現。OBS Nodeを最小限改修してTRTCプロトコル・共演・クラウドミキシング・SEI同期を追加。マルチ/サブルームアーキテクチャを設計し、試合映像・配信者映像・状態ストリームを統合。</span></p>
-          <p><span class="zh">落地跨进程「挖洞 + 同层渲染」：主进程创建原生子窗口，通过 TRTC SDK + SDL + GPU 渲染视频，规避跨进程传帧开销。</span><span class="en">Shipped cross-process "hole-punch + same-layer rendering": the main process creates a native child window, rendering video via TRTC SDK + SDL + GPU, avoiding cross-process frame-passing overhead.</span><span class="ja">クロスプロセス「穴あけ＋同層レンダリング」を実装。メインプロセスがネイティブ子ウィンドウを作成し、TRTC SDK + SDL + GPU で映像をレンダリングし、プロセス間フレーム転送のオーバーヘッドを回避。</span></p>
-          <p class="result"><strong><span class="zh">成果：</span><span class="en">Results:</span><span class="ja">成果：</span></strong> <span class="zh">本地预览延迟降至 5ms 以内，CPU 占用降至 10% 以下，支撑业务上线。</span><span class="en">local preview latency &lt; 5ms, CPU &lt; 10%, supporting production launch.</span><span class="ja">ローカルプレビュー遅延を5ms未満に、CPU使用率を10%未満に抑え、本番リリースを支えた。</span></p>
-        </article>
-
-        <article class="project">
-          <div class="p-head">
-            <h3><span class="zh">赛事互动与客户端性能优化</span><span class="en">Match Interaction &amp; Client Perf</span><span class="ja">試合インタラクション＆クライアント性能</span></h3>
-            <span class="p-tag"><span class="zh">腾讯体育 · 2022 - 至今</span><span class="en">Tencent Sports · 2022–present</span><span class="ja">テンセント・スポーツ・2022–現在</span></span>
-          </div>
-          <p><span class="zh">推动弹幕 2.0 升级，接入 Magic Danmaku，支撑奥运会、NBA 季后赛等大型赛事氛围能力。落地重 WebView 页面预渲染，在金币页、帖子底层页等场景将首屏耗时下降约 87%。参与鸿蒙版本建设，使用 AI 工具辅助 ArkTS / KMM 接口对齐、样例生成与代码评审，沉淀跨平台 UI 与业务共享实践。</span><span class="en">Drove Danmaku 2.0 with Magic Danmaku for Olympics/NBA playoffs atmosphere. Pre-rendered heavy WebViews, cutting first-screen time ~87% on coin/post pages. Contributed to the HarmonyOS build using AI for ArkTS/KMM alignment, sample gen and review, accumulating cross-platform UI/business sharing practices.</span><span class="ja">Magic Danmakuを用いた弾幕2.0を導入し、オリンピックやNBAプレーオフなどの大型試合の雰囲気を演出。重いWebViewのプリレンダリングにより、コイン/投稿ページ等で初回描画時間を約87%短縮。HarmonyOS版の開発に参画し、AIでArkTS/KMMのインターフェース整合・サンプル生成・レビューを支援し、クロスプラットフォームのUI・業務共有の実践を蓄積。</span></p>
-        </article>
+        </div>
       </section>
-
-      <section id="output" class="card">
-        <h2><span class="zh">技术输出</span><span class="en">Tech Output</span><span class="ja">技術アウトプット</span></h2>
-        <p><span class="zh">沉淀 PC 开播助手、蓝盾流水线插件、FFMPEG + Golang 视频字幕工具、SwiftUI 实践等工程经验。早期输出 React Native 与 Sketch 插件开发文章，覆盖移动端、桌面端与设计工具链实践。</span><span class="en">Authored the PC streaming assistant, BlueShield pipeline plugin, FFMPEG + Golang subtitle tool and SwiftUI practices. Earlier wrote React Native and Sketch plugin articles covering mobile, desktop and design-tooling.</span><span class="ja">PC配信アシスタント、BlueShieldパイプラインプラグイン、FFMPEG + Golang字幕ツール、SwiftUI実践などの経験を蓄積。以前はReact NativeやSketchプラグイン開発の記事を執筆し、モバイル・デスクトップ・デザインツールチェーンをカバー。</span></p>
+      <section class="resume-extra">
+        <div class="frame">
+          <section id="skills" class="card">
+            <h2><span class="zh">核心技能</span><span class="en">Core skills</span><span class="ja">主なスキル</span></h2>
+            <div class="skill-group">
+              <h3>iOS</h3>
+              <ul class="tags">
+                <li>Swift</li>
+                <li>Objective-C</li>
+                <li>UIKit</li>
+                <li>SwiftUI</li>
+                <li>XCTest</li>
+                <li>CocoaPods</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3><span class="zh">跨平台 / 桌面端</span><span class="en">Cross-platform / Desktop</span><span class="ja">クロスプラットフォーム / デスクトップ</span></h3>
+              <ul class="tags">
+                <li>KMP</li>
+                <li>Compose</li>
+                <li>Cocos Creator</li>
+                <li>Electron</li>
+                <li>Node.js</li>
+                <li>React Native</li>
+                <li>ArkTS</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3><span class="zh">音视频 / 图形 / 互动</span><span class="en">AV / Graphics / Interaction</span><span class="ja">音声・映像 / グラフィックス / インタラクション</span></h3>
+              <ul class="tags">
+                <li>TRTC</li>
+                <li>OBS Node</li>
+                <li>SDL</li>
+                <li>Metal</li>
+                <li>SceneKit</li>
+                <li>FFMPEG</li>
+                <li>JSBridge / JSB</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3><span class="zh">工程化</span><span class="en">Engineering</span><span class="ja">エンジニアリング</span></h3>
+              <ul class="tags">
+                <li>CI/CD</li>
+                <li>Gradle</li>
+                <li><span class="zh">工具链建设</span><span class="en">Tooling</span><span class="ja">ツールチェーン</span></li>
+              </ul>
+            </div>
+          </section>
+          <section id="education" class="card">
+            <h2><span class="zh">教育经历</span><span class="en">Education</span><span class="ja">学歴</span></h2>
+            <ul class="edu">
+              <li><span class="e-org"><span class="zh">烟台大学</span><span class="en">Yantai University</span><span class="ja">煙台大学</span></span><span class="e-degree"><span class="zh">英语笔译 · 硕士</span><span class="en">MA Translation</span><span class="ja">英訳・修士</span></span><span class="e-date">2011 — 2013</span></li>
+              <li><span class="e-org"><span class="zh">菏泽学院</span><span class="en">Heze University</span><span class="ja">菏沢学院</span></span><span class="e-degree"><span class="zh">英语 · 本科</span><span class="en">BA English</span><span class="ja">英語・学士</span></span><span class="e-date">2006 — 2010</span></li>
+            </ul>
+          </section>
+        </div>
       </section>
-
-      <section id="education" class="card">
-        <h2><span class="zh">教育经历</span><span class="en">Education</span><span class="ja">学歴</span></h2>
-        <ul class="edu">
-          <li>
-            <span class="e-org"><span class="zh">烟台大学</span><span class="en">Yantai University</span><span class="ja">煙台大学</span></span>
-            <span class="e-degree"><span class="zh">英语笔译 · 硕士</span><span class="en">MA Translation</span><span class="ja">英訳・修士</span></span>
-            <span class="e-date">2011 - 2013</span>
-          </li>
-          <li>
-            <span class="e-org"><span class="zh">菏泽学院</span><span class="en">Heze University</span><span class="ja">菏沢学院</span></span>
-            <span class="e-degree"><span class="zh">英语 · 本科</span><span class="en">BA English</span><span class="ja">英語・学士</span></span>
-            <span class="e-date">2006 - 2010</span>
-          </li>
-        </ul>
-      </section>
-
-    </div>
-  </main>
-
-  <footer class="footer">
-    <p>© <span id="year"></span> <span class="zh">姜振华 (Sam) · 简历由静态页面生成，托管于 GitHub Pages</span><span class="en">Jiang Zhenhua (Sam) · Resume generated as a static site, hosted on GitHub Pages</span><span class="ja">姜振華 (Sam) ・本履歴書は静的サイトとして生成され、GitHub Pagesで公開</span></p>
-    <p class="footer-links">
-      <a href="https://github.com/AmatsuZero" target="_blank" rel="noopener">GitHub</a> ·
-      <a href="https://www.zhihu.com/people/jiang-zhen-hua-86" target="_blank" rel="noopener">Zhihu</a> ·
-      <a href="https://amatsuzero.github.io/LastStand/" target="_blank" rel="noopener">Blog</a>
-    </p>
-  </footer>
-
-  <script>
-    (function () {
-      var LANGS = ['zh', 'en', 'ja'];
-      var NEXT_LABEL = { zh: 'EN', en: '日本語', ja: '中文' };
-      var HTML_LANG = { zh: 'zh-CN', en: 'en', ja: 'ja' };
-      var body = document.body, btn = document.getElementById('langToggle'), html = document.documentElement;
-
-      function detect() {
-        var l = (navigator.language || 'zh').toLowerCase();
-        if (l.indexOf('ja') === 0) return 'ja';
-        if (l.indexOf('en') === 0) return 'en';
-        return 'zh';
-      }
-      function apply(lang) {
-        body.className = 'lang-' + lang;
-        html.setAttribute('lang', HTML_LANG[lang]);
-        btn.textContent = NEXT_LABEL[lang];
-        try { localStorage.setItem('resume-lang', lang); } catch (e) {}
-      }
-      var saved = 'zh';
-      try { saved = localStorage.getItem('resume-lang') || detect(); } catch (e) { saved = detect(); }
-      if (LANGS.indexOf(saved) < 0) saved = detect();
-      apply(saved);
-
-      btn.addEventListener('click', function () {
-        var idx = LANGS.indexOf(body.className.replace('lang-', ''));
-        apply(LANGS[(idx + 1) % LANGS.length]);
-      });
-
-      document.getElementById('year').textContent = new Date().getFullYear();
-    })();
-  </script>
-</body>
+    </main>
+    <footer class="footer">
+    <p>© <span id="year"></span> <span class="zh">姜振华（Sam）· 托管于 GitHub Pages</span><span class="en">Jiang Zhenhua (Sam) · Hosted on GitHub Pages</span><span class="ja">姜振華（Sam）・GitHub Pagesで公開</span></p>
+    </footer>
+  </body>
 </html>
