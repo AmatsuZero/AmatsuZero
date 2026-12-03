@@ -112,14 +112,16 @@ main[id],main [id]{scroll-margin-top:var(--anchor-offset)}
 .jobs{display:grid;grid-template-columns:1fr auto;gap:8px 14px;margin-top:15px;font-size:14px}
 .jobs dd{color:var(--muted);text-align:right}
 .writing{margin:10px 0 0;padding-left:18px;font-size:14px}
+.article-note{margin:2px 0 7px;color:var(--muted);font-size:13px}
 .contact{margin-top:23px;display:grid;grid-template-columns:1fr 142px;gap:13px;align-items:center;padding-top:13px;border-top:1px solid var(--line)}
 .contact h3{font-size:22px}
 .contact .qr img{width:142px;border-radius:4px}
 .contact p{font-size:13px;color:var(--muted);margin-top:5px}
-.contact .profile{display:flex;gap:8px;align-items:center;margin-top:7px;color:var(--accent);font-size:13px}
+.contact .profile{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:7px;color:var(--accent);font-size:13px}
 .contact .profile img{width:27px;border-radius:4px}
 .contact .contact-links{display:flex;flex-wrap:wrap;gap:4px 13px;list-style:none;padding:0;margin:8px 0 0;font-size:13px}
 .contact a{overflow-wrap:anywhere}
+.footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:18px 17px;font-size:12px}
 @media(prefers-reduced-motion:no-preference){
   .hero-work{animation:appear .64s cubic-bezier(.15,.7,.2,1) both}
   .animate .track i{animation:grow .9s cubic-bezier(.15,.7,.2,1) both}

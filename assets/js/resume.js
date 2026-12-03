@@ -5,6 +5,7 @@ const header = document.querySelector('header');
 const language = document.getElementById('language');
 const chart = document.getElementById('timing');
 const replay = document.getElementById('replay');
+document.getElementById('year').textContent = new Date().getFullYear();
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const languages = {
   zh: {
