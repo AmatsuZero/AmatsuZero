@@ -4,7 +4,7 @@
 
 I build client-side products for live streaming, sports content, interaction and audio/video scenarios — driving complex features from prototyping to production. Solid iOS fundamentals with cross-platform reach (KMM/Compose, Cocos, Electron/Node.js, React Native, HarmonyOS ArkTS), strong in performance optimization and stability, and fluent with AI tooling across the dev workflow.
 
-📄 **Resume**: [amatsuzero.github.io/AmatsuZero](https://amatsuzero.github.io/AmatsuZero/) · 📝 **Blog**: [LastStand](https://amatsuzero.github.io/LastStand/) · 💡 **Zhihu**: [@姜振华](https://www.zhihu.com/people/jiang-zhen-hua-86)
+📄 [Portfolio](https://amatsuzero.github.io/AmatsuZero/) · [中文简历（PDF）](https://amatsuzero.github.io/AmatsuZero/assets/resume.pdf) · 📝 **Blog**: [LastStand](https://amatsuzero.github.io/LastStand/) · 💡 **Zhihu**: [@姜振华](https://www.zhihu.com/people/jiang-zhen-hua-86)
 
 ## 🔧 Tech & Tools
 
@@ -45,7 +45,8 @@ I build client-side products for live streaming, sports content, interaction and
 
 ## 💼 Experience
 
-- **Tencent** · iOS / Client Engineer (Tencent Sports) · 2021.05 - present
+- **UGREEN Smart Home** · Senior iOS Engineer · 2026.09 - present
+- **Tencent** · iOS / Client Engineer (Tencent Sports) · 2021.05 - 2026.07
 - **Baidu** · Senior iOS Engineer · 2018.05 - 2021.04
 - **Beijing Modao Keshí Tech** · Client Engineer · 2017.04 - 2018.05
 - **Beijing Sixiang Lianchuang Tech** · iOS Engineer · 2016.04 - 2017.03
