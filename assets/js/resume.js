@@ -10,28 +10,28 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const languages = {
   zh: {
     tag: 'zh-CN',
-    title: '姜振华（Sam Jiang）· 资深 iOS 开发工程师',
-    description: '姜振华（Sam Jiang）的客户端项目作品集。绿联智能家居资深 iOS 开发工程师，曾参与腾讯体育、腾讯视频、微视和百度富媒体产品开发。',
+    title: '姜振华（Sam Jiang）· 资深 iOS 开发工程师简历与作品集',
+    description: '姜振华（Sam Jiang / AmatsuZero）的个人简历与客户端作品集。2015 年起从事 iOS 与客户端开发，现任绿联智能家居资深 iOS 开发工程师，曾就职于腾讯（腾讯体育、腾讯视频）、百度（直播中台、全民小视频）与墨刀，专注 iOS、KMP、Cocos 3D、Electron 及音视频与性能优化。',
   },
   en: {
     tag: 'en',
-    title: 'Sam Jiang · Senior iOS Engineer',
-    description: 'Selected client engineering work by Sam Jiang, a senior iOS engineer at UGREEN Smart Home with experience at Tencent, Baidu, and Modao.',
+    title: 'Sam Jiang (Jiang Zhenhua) · Senior iOS Engineer Resume & Portfolio',
+    description: 'Selected client engineering work by Sam Jiang (Jiang Zhenhua / AmatsuZero), a senior iOS engineer at UGREEN Smart Home with experience at Tencent, Baidu, and Modao.',
   },
   ja: {
     tag: 'ja',
-    title: '姜振華（Sam Jiang） · シニア iOS エンジニア',
-    description: '姜振華（Sam Jiang）のクライアント開発実績。UGREENのスマートホーム部門でiOS開発を担当し、テンセント、バイドゥ、墨刀に在籍。',
+    title: '姜振華（Sam Jiang） · シニア iOS エンジニア履歴書・ポートフォリオ',
+    description: '姜振華（Sam Jiang / AmatsuZero）のクライアント開発実績。UGREENのスマートホーム部門でiOS開発を担当し、テンセント、バイドゥ、墨刀に在籍。',
   },
 };
 
-function browserLanguage() {
-  const primary = navigator.language?.toLowerCase().split('-')[0];
-  return Object.hasOwn(languages, primary) ? primary : 'zh';
+function queryLanguage() {
+  const param = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
+  return Object.hasOwn(languages, param) ? param : null;
 }
 
 function applyLanguage(preference) {
-  const selected = Object.hasOwn(languages, preference) ? preference : browserLanguage();
+  const selected = Object.hasOwn(languages, preference) ? preference : 'zh';
   const locale = languages[selected];
   root.lang = locale.tag;
   document.title = locale.title;
@@ -41,7 +41,7 @@ function applyLanguage(preference) {
     image.alt = image.getAttribute('data-alt-' + selected);
   });
   try {
-    localStorage.setItem('resume-lang', selected);
+    if (preference) localStorage.setItem('resume-lang', selected);
   } catch {
     // The current selection works when storage is unavailable.
   }
@@ -51,10 +51,10 @@ let savedLanguage;
 try {
   savedLanguage = localStorage.getItem('resume-lang');
 } catch {
-  // Use the browser language when storage is unavailable.
+  // Use the default language when storage is unavailable.
 }
 language.disabled = false;
-applyLanguage(savedLanguage);
+applyLanguage(queryLanguage() || savedLanguage);
 language.addEventListener('change', () => applyLanguage(language.value));
 
 function playChart() {
