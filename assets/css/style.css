@@ -113,9 +113,11 @@ main[id],main [id]{scroll-margin-top:var(--anchor-offset)}
 .jobs dd{color:var(--muted);text-align:right}
 .writing{margin:10px 0 0;padding-left:18px;font-size:14px}
 .article-note{margin:2px 0 7px;color:var(--muted);font-size:13px}
-.contact{margin-top:23px;display:grid;grid-template-columns:1fr 142px;gap:13px;align-items:center;padding-top:13px;border-top:1px solid var(--line)}
+.contact{margin-top:23px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding-top:13px;border-top:1px solid var(--line)}
 .contact h3{font-size:22px}
-.contact .qr img{width:142px;border-radius:4px}
+.contact .qr-group{display:flex;gap:12px;align-items:flex-start}
+.contact .qr{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;color:var(--muted);font-size:11px}
+.contact .qr img{width:116px;height:116px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
 .contact p{font-size:13px;color:var(--muted);margin-top:5px}
 .contact .profile{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:7px;color:var(--accent);font-size:13px}
 .contact .profile img{width:27px;border-radius:4px}
@@ -158,4 +160,4 @@ main[id],main [id]{scroll-margin-top:var(--anchor-offset)}
   .product-band li{grid-column:span 2}
   .product-band li:nth-child(5){grid-column:2/span 2}
 }
-@media(max-width:400px){.contact{grid-template-columns:1fr 130px}.proof{gap:8px}.split-story{column-gap:11px}}
+@media(max-width:480px){.contact{grid-template-columns:1fr}.contact .qr-group{margin-top:4px}.proof{gap:8px}.split-story{column-gap:11px}}

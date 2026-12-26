@@ -4,7 +4,7 @@
 
 I build client-side products for live streaming, sports content, interaction and audio/video scenarios — driving complex features from prototyping to production. Solid iOS fundamentals with cross-platform reach (KMM/Compose, Cocos, Electron/Node.js, React Native, HarmonyOS ArkTS), strong in performance optimization and stability, and fluent with AI tooling across the dev workflow.
 
-📄 [Portfolio](https://amatsuzero.github.io/AmatsuZero/) · [中文简历（PDF）](https://amatsuzero.github.io/AmatsuZero/assets/resume.pdf) · 📝 **Blog**: [LastStand](https://amatsuzero.github.io/LastStand/) · 💡 **Zhihu**: [@姜振华](https://www.zhihu.com/people/jiang-zhen-hua-86)
+📄 [Portfolio](https://amatsuzero.github.io/AmatsuZero/) · [中文简历（PDF）](https://amatsuzero.github.io/AmatsuZero/assets/resume.pdf) · 📝 **Blog**: [LastStand](https://amatsuzero.github.io/LastStand/) · 💡 **Zhihu**: [@姜振华](https://www.zhihu.com/people/jiang-zhen-hua-86) · 💬 **公众号**: [主线程之外](https://amatsuzero.github.io/LastStand/about/#wechat-mp)
 
 ## 🔧 Tech & Tools
 
@@ -63,4 +63,5 @@ I build client-side products for live streaming, sports content, interaction and
 [![GitHub](https://img.shields.io/badge/GitHub-AmatsuZero-181717?style=flat&logo=github&logoColor=white)](https://github.com/AmatsuZero)
 [![Zhihu](https://img.shields.io/badge/Zhihu-姜振华-0084FF?style=flat&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/jiang-zhen-hua-86)
 [![Blog](https://img.shields.io/badge/Blog-LastStand-6aa6f8?style=flat&logo=githubpages&logoColor=white)](https://amatsuzero.github.io/LastStand/)
+[![WeChat MP](https://img.shields.io/badge/WeChat_MP-主线程之外-07C160?style=flat&logo=wechat&logoColor=white)](https://amatsuzero.github.io/LastStand/about/#wechat-mp)
 [![Email](https://img.shields.io/badge/Email-jzh16s%40hotmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jzh16s@hotmail.com)
